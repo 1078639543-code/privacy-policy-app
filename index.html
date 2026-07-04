@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - The Last Employee</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "微软雅黑", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .lang-switch {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .lang-btn {
+            padding: 8px 16px;
+            border: 2px solid #4285f4;
+            background: white;
+            color: #4285f4;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .lang-btn:hover {
+            background: #4285f4;
+            color: white;
+        }
+
+        .lang-btn.active {
+            background: #4285f4;
+            color: white;
+        }
+
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #4285f4;
+            padding-bottom: 15px;
+        }
+
+        .update-date {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #34495e;
+            margin-top: 25px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            margin: 15px 0;
+            padding-left: 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+
+        .contact-info {
+            background-color: #e8f5e9;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        a {
+            color: #4285f4;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                position: relative;
+                padding-top: 60px;
+            }
+
+            .lang-switch {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="switchLang('zh')">中文</button>
+            <button class="lang-btn" onclick="switchLang('en')">English</button>
+        </div>
+
+        <!-- 中文版 -->
+        <div id="zh-content" class="lang-content active">
+            <h1>隐私政策</h1>
+            <p class="update-date"><strong>生效日期：</strong>2026年7月4日</p>
+
+            <p>感谢您使用「The Last Employee」（以下简称"本应用"或"本游戏"）。本隐私政策旨在帮助您了解我们如何收集、使用、存储和保护您的信息。请您在使用本应用前仔细阅读以下内容。</p>
+
+            <div class="highlight">
+                <strong>重要提示：</strong>本应用高度重视用户隐私保护。本游戏在本地运行，不收集、不存储、不传输任何用户个人信息至开发者服务器。
+            </div>
+
+            <h2>一、适用范围</h2>
+            <p>本隐私政策适用于「The Last Employee」移动应用程序的所有版本和平台。</p>
+
+            <h2>二、信息收集与使用</h2>
+
+            <h3>2.1 我们不收集的信息</h3>
+            <p>本应用<strong>不会收集</strong>以下任何个人信息：</p>
+            <ul>
+                <li>姓名、电话号码、电子邮箱等个人身份信息</li>
+                <li>设备地理位置信息</li>
+                <li>通讯录、联系人信息</li>
+                <li>摄像头、麦克风等敏感权限数据</li>
+                <li>短信、通话记录等通信内容</li>
+                <li>设备上的其他应用信息</li>
+            </ul>
+
+            <h3>2.2 本地存储的数据</h3>
+            <p>本应用仅在您的设备本地存储以下游戏数据：</p>
+            <ul>
+                <li><strong>游戏进度数据：</strong>包括关卡进度、游戏状态、成就解锁等</li>
+                <li><strong>用户设置：</strong>包括音乐开关、界面主题等偏好设置</li>
+                <li><strong>存档数据：</strong>玩家自主保存的游戏存档</li>
+            </ul>
+            <p>这些数据仅存储在您的设备本地存储（LocalStorage/SharedPreferences）中，<strong>不会上传至任何服务器</strong>。</p>
+
+            <h2>三、第三方服务</h2>
+
+            <h3>3.1 Google AdMob 广告服务</h3>
+            <p>本应用集成了 Google AdMob 广告服务，用于展示激励视频广告。当您选择观看广告时，AdMob 可能会收集以下信息：</p>
+            <ul>
+                <li><strong>设备信息：</strong>设备型号、操作系统版本、屏幕尺寸等</li>
+                <li><strong>广告标识符：</strong>Google 广告 ID（GAID），用于提供个性化广告</li>
+                <li><strong>使用数据：</strong>广告展示、点击、互动等匿名统计数据</li>
+                <li><strong>网络信息：</strong>IP 地址、网络类型（Wi-Fi/移动数据）</li>
+            </ul>
+
+            <p><strong>重要说明：</strong></p>
+            <ul>
+                <li>广告是<strong>完全可选的</strong>，您可以选择不观看广告继续游戏</li>
+                <li>上述数据由 Google AdMob 独立收集和处理，受 Google 隐私政策约束</li>
+                <li>本应用开发者<strong>无法访问</strong>这些广告相关数据</li>
+                <li>您可以在设备设置中管理广告个性化选项或重置广告 ID</li>
+            </ul>
+
+            <p><strong>相关隐私政策：</strong></p>
+            <ul>
+                <li>Google 隐私政策：<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+                <li>Google AdMob 政策：<a href="https://support.google.com/admob/answer/6128543" target="_blank">https://support.google.com/admob/answer/6128543</a></li>
+            </ul>
+
+            <h3>3.2 如何管理广告设置</h3>
+            <p><strong>Android 设备：</strong></p>
+            <ul>
+                <li>前往「设置」→「Google」→「广告」</li>
+                <li>您可以选择「停用广告个性化」或「重置广告 ID」</li>
+            </ul>
+
+            <h2>四、数据安全</h2>
+            <p>由于游戏数据仅存储在您的设备本地，我们无法为您提供云端备份服务。请注意：</p>
+            <ul>
+                <li>清除应用数据或卸载应用将导致游戏进度丢失</li>
+                <li>更换设备无法自动同步游戏进度</li>
+                <li>建议您定期使用游戏内的存档管理功能保存进度</li>
+            </ul>
+
+            <h2>五、儿童隐私保护</h2>
+            <p>本应用适合所有年龄段用户使用。我们不会主动收集 13 岁以下儿童的个人信息。本应用的设计符合以下原则：</p>
+            <ul>
+                <li>无需注册或登录即可使用全部功能</li>
+                <li>不包含社交互动功能</li>
+                <li>不包含应用内购买</li>
+                <li>广告内容经过筛选，符合全年龄段标准</li>
+            </ul>
+
+            <h2>六、权限说明</h2>
+            <p>本应用仅申请以下必要权限：</p>
+            <ul>
+                <li><strong>网络访问权限（INTERNET）：</strong>用于加载广告内容</li>
+                <li><strong>网络状态权限（ACCESS_NETWORK_STATE）：</strong>用于检测网络连接状态</li>
+            </ul>
+            <p>本应用<strong>不申请</strong>任何其他系统权限。</p>
+
+            <h2>七、数据共享与披露</h2>
+            <p>我们<strong>不会</strong>向任何第三方出售、出租或共享您的个人信息，除非：</p>
+            <ul>
+                <li>获得您的明确同意</li>
+                <li>法律法规要求</li>
+                <li>司法机关或政府部门依法要求</li>
+            </ul>
+
+            <h2>八、用户权利</h2>
+            <p>您对自己的数据拥有完全控制权：</p>
+            <ul>
+                <li><strong>访问权：</strong>您可以随时在游戏内查看自己的进度和设置</li>
+                <li><strong>删除权：</strong>您可以通过清除应用数据或卸载应用删除所有本地数据</li>
+                <li><strong>拒绝权：</strong>您可以选择不观看广告，不会影响游戏核心功能</li>
+            </ul>
+
+            <h2>九、跨境数据传输</h2>
+            <p>由于本应用使用 Google AdMob 服务，在您观看广告时，部分数据可能会传输至 Google 位于其他国家/地区的服务器。Google 承诺遵守适用的数据保护法律。</p>
+
+            <h2>十、隐私政策的变更</h2>
+            <p>我们可能会不定期更新本隐私政策。当我们对隐私政策做出重大变更时，会在应用内发布通知或更新本页面。</p>
+            <ul>
+                <li>隐私政策的最新版本将始终在本页面展示</li>
+                <li>继续使用本应用即表示您同意更新后的隐私政策</li>
+                <li>建议您定期查看本页面以了解最新变更</li>
+            </ul>
+
+            <h2>十一、联系我们</h2>
+            <div class="contact-info">
+                <p>如果您对本隐私政策有任何疑问、意见或建议，或者希望行使您的相关权利，请通过以下方式与我们联系：</p>
+                <ul>
+                    <li><strong>应用名称：</strong>The Last Employee</li>
+                    <li><strong>开发者：</strong>宋成喜</li>
+                    <li><strong>电子邮箱：</strong><a href="mailto:1078639543@qq.com">1078639543@qq.com</a></li>
+                </ul>
+                <p>我们将在收到您的请求后尽快回复（通常在 15 个工作日内）。</p>
+            </div>
+
+            <h2>十二、适用法律</h2>
+            <p>本隐私政策的解释、执行和争议解决适用中华人民共和国法律。如发生争议，双方应友好协商解决；协商不成的，任何一方可向有管辖权的人民法院提起诉讼。</p>
+
+            <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
+
+            <p style="text-align: center; color: #888; font-size: 14px;">
+                © 2026 宋成喜. All rights reserved.<br>
+                最后更新：2026年7月4日
+            </p>
+        </div>
+
+        <!-- English Version -->
+        <div id="en-content" class="lang-content">
+            <h1>Privacy Policy</h1>
+            <p class="update-date"><strong>Effective Date:</strong> July 4, 2026</p>
+
+            <p>Thank you for using "The Last Employee" (hereinafter referred to as "this Application" or "this Game"). This Privacy Policy is designed to help you understand how we collect, use, store, and protect your information. Please read the following carefully before using this Application.</p>
+
+            <div class="highlight">
+                <strong>Important Notice:</strong> This Application highly values user privacy protection. This Game runs locally and does not collect, store, or transmit any user personal information to the developer's servers.
+            </div>
+
+            <h2>1. Scope of Application</h2>
+            <p>This Privacy Policy applies to all versions and platforms of the "The Last Employee" mobile application.</p>
+
+            <h2>2. Information Collection and Use</h2>
+
+            <h3>2.1 Information We Do Not Collect</h3>
+            <p>This Application <strong>does not collect</strong> any of the following personal information:</p>
+            <ul>
+                <li>Personal identification information such as name, phone number, email address</li>
+                <li>Device location information</li>
+                <li>Contact list or address book information</li>
+                <li>Sensitive permission data such as camera, microphone</li>
+                <li>Communication content such as SMS, call logs</li>
+                <li>Information about other applications on your device</li>
+            </ul>
+
+            <h3>2.2 Locally Stored Data</h3>
+            <p>This Application only stores the following game data locally on your device:</p>
+            <ul>
+                <li><strong>Game Progress Data:</strong> Including level progress, game status, achievement unlocks, etc.</li>
+                <li><strong>User Settings:</strong> Including music toggle, interface theme, and other preference settings</li>
+                <li><strong>Save Data:</strong> Player-saved game archives</li>
+            </ul>
+            <p>This data is only stored in your device's local storage (LocalStorage/SharedPreferences) and <strong>is not uploaded to any server</strong>.</p>
+
+            <h2>3. Third-Party Services</h2>
+
+            <h3>3.1 Google AdMob Advertising Service</h3>
+            <p>This Application integrates Google AdMob advertising service to display rewarded video ads. When you choose to watch ads, AdMob may collect the following information:</p>
+            <ul>
+                <li><strong>Device Information:</strong> Device model, operating system version, screen size, etc.</li>
+                <li><strong>Advertising Identifier:</strong> Google Advertising ID (GAID), used to provide personalized ads</li>
+                <li><strong>Usage Data:</strong> Anonymous statistics on ad impressions, clicks, interactions, etc.</li>
+                <li><strong>Network Information:</strong> IP address, network type (Wi-Fi/mobile data)</li>
+            </ul>
+
+            <p><strong>Important Notes:</strong></p>
+            <ul>
+                <li>Ads are <strong>completely optional</strong>; you can choose not to watch ads and continue playing</li>
+                <li>The above data is independently collected and processed by Google AdMob, subject to Google's Privacy Policy</li>
+                <li>The Application developer <strong>cannot access</strong> this advertising-related data</li>
+                <li>You can manage ad personalization options or reset your advertising ID in device settings</li>
+            </ul>
+
+            <p><strong>Related Privacy Policies:</strong></p>
+            <ul>
+                <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+                <li>Google AdMob Policy: <a href="https://support.google.com/admob/answer/6128543" target="_blank">https://support.google.com/admob/answer/6128543</a></li>
+            </ul>
+
+            <h3>3.2 How to Manage Ad Settings</h3>
+            <p><strong>Android Devices:</strong></p>
+            <ul>
+                <li>Go to "Settings" → "Google" → "Ads"</li>
+                <li>You can choose "Opt out of Ads Personalization" or "Reset advertising ID"</li>
+            </ul>
+
+            <h2>4. Data Security</h2>
+            <p>Since game data is only stored locally on your device, we cannot provide cloud backup services. Please note:</p>
+            <ul>
+                <li>Clearing application data or uninstalling the app will result in loss of game progress</li>
+                <li>Changing devices will not automatically sync game progress</li>
+                <li>We recommend regularly using the in-game archive management feature to save progress</li>
+            </ul>
+
+            <h2>5. Children's Privacy Protection</h2>
+            <p>This Application is suitable for users of all ages. We do not actively collect personal information from children under 13. The design of this Application adheres to the following principles:</p>
+            <ul>
+                <li>No registration or login required to use all features</li>
+                <li>Does not include social interaction features</li>
+                <li>Does not include in-app purchases</li>
+                <li>Ad content is filtered and appropriate for all ages</li>
+            </ul>
+
+            <h2>6. Permission Description</h2>
+            <p>This Application only requests the following necessary permissions:</p>
+            <ul>
+                <li><strong>Internet Access Permission (INTERNET):</strong> Used to load advertising content</li>
+                <li><strong>Network State Permission (ACCESS_NETWORK_STATE):</strong> Used to detect network connection status</li>
+            </ul>
+            <p>This Application <strong>does not request</strong> any other system permissions.</p>
+
+            <h2>7. Data Sharing and Disclosure</h2>
+            <p>We <strong>will not</strong> sell, rent, or share your personal information with any third party, unless:</p>
+            <ul>
+                <li>We have obtained your explicit consent</li>
+                <li>Required by laws and regulations</li>
+                <li>Required by judicial authorities or government departments in accordance with law</li>
+            </ul>
+
+            <h2>8. User Rights</h2>
+            <p>You have complete control over your own data:</p>
+            <ul>
+                <li><strong>Right of Access:</strong> You can view your progress and settings in the game at any time</li>
+                <li><strong>Right of Deletion:</strong> You can delete all local data by clearing application data or uninstalling the app</li>
+                <li><strong>Right to Refuse:</strong> You can choose not to watch ads without affecting core game functionality</li>
+            </ul>
+
+            <h2>9. Cross-Border Data Transfer</h2>
+            <p>As this Application uses Google AdMob services, when you watch ads, some data may be transferred to Google's servers located in other countries/regions. Google commits to complying with applicable data protection laws.</p>
+
+            <h2>10. Changes to Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. When we make significant changes to the Privacy Policy, we will publish a notice in the Application or update this page.</p>
+            <ul>
+                <li>The latest version of the Privacy Policy will always be displayed on this page</li>
+                <li>Continued use of this Application indicates your agreement to the updated Privacy Policy</li>
+                <li>We recommend that you regularly review this page to stay informed of the latest changes</li>
+            </ul>
+
+            <h2>11. Contact Us</h2>
+            <div class="contact-info">
+                <p>If you have any questions, comments, or suggestions about this Privacy Policy, or wish to exercise your related rights, please contact us through the following methods:</p>
+                <ul>
+                    <li><strong>Application Name:</strong> The Last Employee</li>
+                    <li><strong>Developer:</strong> Song Chengxi</li>
+                    <li><strong>Email:</strong> <a href="mailto:1078639543@qq.com">1078639543@qq.com</a></li>
+                </ul>
+                <p>We will respond to your request as soon as possible (usually within 15 business days).</p>
+            </div>
+
+            <h2>12. Applicable Law</h2>
+            <p>The interpretation, execution, and dispute resolution of this Privacy Policy are governed by the laws of the People's Republic of China. In case of any dispute, the parties shall resolve it through friendly consultation; if consultation fails, either party may file a lawsuit with a competent people's court.</p>
+
+            <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
+
+            <p style="text-align: center; color: #888; font-size: 14px;">
+                © 2026 Song Chengxi. All rights reserved.<br>
+                Last Updated: July 4, 2026
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            // Hide all content
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            // Remove active state from all buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected language content
+            document.getElementById(lang + '-content').classList.add('active');
+
+            // Set active button
+            event.target.classList.add('active');
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        }
+    </script>
+</body>
+</html>
